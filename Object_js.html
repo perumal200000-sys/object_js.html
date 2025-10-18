@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            background-color: lightcoral;
+        }
+        h1{
+            
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Objects</h1>
+
+    <script>
+
+
+// create name,age in object....
+
+    const person = {
+    name: "Guru",
+    age: 21,
+    sayHello: function() {
+        console.log(`Hello, Im ${this.name} My age is ${this.age}.`);
+  }
+}   
+
+person.sayHello();
+
+//Using the modify and access the property....
+
+     const person1 = {
+    name: "Guru",
+    age: 21,
+    sayHello: function() {
+        console.log(`Hello, Im ${this.name} My age is ${this.age}.`);
+     }
+ }
+    console.log(person1.name); 
+    console.log(person1["age"]);
+    person1.name = "Bob";
+    person1["age"] = 30;
+    person1.sayHello();
+
+//  Call the object method
+
+    const dress = {
+  brand: "Us polo",
+  model: "Max",
+  start: function() {
+    console.log(`The ${this.brand} ${this.model} has started.`);
+  }
+};
+
+
+dress.start();
+
+    </script>
+</body>
+</html>
